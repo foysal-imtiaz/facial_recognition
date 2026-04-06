@@ -1,0 +1,27 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+Lib/
+Scripts/
+Include/
+pyvenv.cfg
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Optional: databases
+*.sqlite3
+
+# Optional: compiled / binary junk
+*.whl
+*.exe
